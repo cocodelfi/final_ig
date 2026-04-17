@@ -1,0 +1,149 @@
+* {
+    font-family: 'Times New Roman', Times, serif;
+    color: #333;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    text-align: center;
+}
+
+p {
+    font-size: larger;
+    text-align: justify;
+}
+
+body {
+    background-color: #E8F4F5;
+}
+
+main {
+    background-color: #E8F4F5;
+    padding: 0 0 15px;
+}
+
+section {
+    margin: 0 0 10px;
+}
+
+article {
+    margin: 5px 0;
+}
+
+.exp .card:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, .12), 0 4px 8px rgba(0, 0, 0, .10);
+    cursor: default;
+}
+
+.hab {
+    padding: 10px;
+    margin: 0 auto;
+}
+section article ul {
+    padding-left: 0; 
+}
+
+section article li {
+    margin-left: 0;
+}
+.form {
+    max-width: 80%;
+}
+
+li {
+    list-style-type: none;
+}
+
+.descuentos h5,
+.descuentos p {
+    border-color: rgb(50, 243, 179);
+    color: rgb(251, 251, 251);
+}
+
+/* juego */
+#game {
+    display: flex;
+    justify-content: center;
+    width: 80%;
+}
+
+.maincontainer {
+    width: 100px;
+    height: 100px;
+    margin: 3px auto;
+    display: flex;
+    justify-content: center;
+}
+
+.cart {
+    width: 120px;
+    height: 100px;
+    perspective: 1000px;
+    margin: 0 auto;
+}
+
+.cart .frente,
+.cart .back {
+    width: 120%;
+    height: 100%;
+    position: absolute;
+    backface-visibility: hidden;
+    /* Ocultar la cara posterior */
+}
+
+.cart .frente {
+    background-color: rgb(245, 223, 179);
+    /* Color de fondo de la cara frontal*/ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cart .back {
+    background-color: rgb(245, 223, 179);
+    /* Color de fondo de la cara posterior */
+    transform: rotateY(180deg);
+    /* Inicialmente oculta*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Animación de giro al hacer clic */
+.cart.flipped .frente {
+    transform: rotateY(180deg);
+    /* Ocultar la cara frontal */
+}
+
+.cart.flipped .back {
+    transform: rotateY(0deg);
+    /* Mostrar la cara posterior */
+    
+}
+
+
+#mensaje {
+    display: none;
+}
+
+#hide {
+    display: none;
+    text-align: center;
+}
+
+/*galeria actividades*/
+.carousel-caption p {
+    color: white;
+}
+section svg{
+    padding: 5px;
+}
+footer {
+    background-color: #E8F4F5;
+
+}
+svg {
+    margin: 5px 0;
+}
